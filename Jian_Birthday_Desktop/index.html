@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce6e9">
+  <title>For Jian ♡</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">✳</span> J <span>♡</span> J <span class="subtitle">/ birthday desktop</span></div>
+    <button type="button" class="plain" id="restartButton">Restart surprise <span aria-hidden="true">↻</span></button>
+  </header>
+
+  <main class="desktop" id="desktop">
+    <div class="desktop-title">
+      <p class="eyebrow">A little digital gift from <span data-sender>REX</span></p>
+      <h1>Happy birthday, <em data-recipient>LOVE LOVE</em>!</h1>
+      <p>Open each folder. A little piece of my heart is waiting for you.</p>
+    </div>
+
+    <div class="workspace">
+      <nav class="folders" aria-label="Birthday folders">
+        <button class="folder active" data-page="wish" type="button" aria-pressed="true">
+          <span class="folder-shape blush" aria-hidden="true"><span>✦</span></span> <span>Birthday wish</span>
+        </button>
+        <button class="folder" data-page="memories" type="button" aria-pressed="false">
+          <span class="folder-shape butter" aria-hidden="true"><span>♡</span></span> <span>Our memories</span>
+        </button>
+        <button class="folder" data-page="music" type="button" aria-pressed="false">
+          <span class="folder-shape lilac" aria-hidden="true"><span>♪</span></span> <span>Our song</span>
+        </button>
+        <button class="folder" data-page="letter" type="button" aria-pressed="false">
+          <span class="folder-shape mint" aria-hidden="true"><span>✉</span></span> <span>Love letter</span>
+        </button>
+        <button class="folder" data-page="reply" type="button" aria-pressed="false">
+          <span class="folder-shape peach" aria-hidden="true"><span>♥</span></span> <span>Leave a note</span>
+        </button>
+      </nav>
+
+      <section class="window" id="mainWindow" aria-label="Birthday surprise window">
+        <div class="window-bar">
+          <div class="window-title"><span class="file-icon" aria-hidden="true">✳</span> <span id="windowTitle">Birthday wish</span></div>
+          <div class="window-controls">
+            <button id="minimize" title="Minimize window" aria-label="Minimize window" type="button">−</button>
+            <button id="closeWindow" title="Close window" aria-label="Close window" type="button">×</button>
+          </div>
+        </div>
+        <div class="window-content">
+          <section class="page wish-page" data-panel="wish">
+            <div class="wish-layout">
+              <div class="cake-scene" id="cakeScene">
+                <span class="sparkle s1" aria-hidden="true">✧</span><span class="sparkle s2" aria-hidden="true">✦</span><span class="sparkle s3" aria-hidden="true">✧</span>
+                <div class="cake" aria-hidden="true">
+                  <div class="candles">
+                    <i class="candle"><b class="flame"></b></i>
+                    <i class="candle tall"><b class="flame"></b></i>
+                    <i class="candle"><b class="flame"></b></i>
+                  </div>
+                  <div class="cake-top"><span>♥</span><span>♥</span><span>♥</span></div>
+                  <div class="cake-bottom"><span></span><span></span><span></span><span></span><span></span></div>
+                  <div class="plate"></div>
+                </div>
+              </div>
+              <div class="wish-text">
+                <p class="small-label">FOR MY FAVORITE PERSON</p>
+                <h2 id="wishHeading">Make a wish,<br><em data-recipient>Jian</em>.</h2>
+                <p id="wishText">Close your eyes and think of all the beautiful things you want this year to bring you.</p>
+                <button class="retro-btn primary" id="blowCandle" type="button">Blow out candles <span aria-hidden="true">✦</span></button>
+                <button class="text-btn" id="relight" type="button" hidden>Light them again</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="page memories-page" data-panel="memories" hidden>
+            <div class="page-heading"><div><p class="small-label">OUR PHOTO ALBUM</p><h2>Moments with you.</h2></div><span id="photoCounter" class="counter">01 / 03</span></div>
+            <div class="photo-layout">
+              <div class="photo-frame">
+                <img id="mainPhoto" src="images/memory1.jpg" alt="A special memory">
+                <div id="photoCaption" class="photo-caption"></div>
+              </div>
+              <div class="photo-side">
+                <div id="thumbnails" class="thumbnails" aria-label="Select memory"></div>
+                <div class="photo-buttons"><button id="prevPhoto" class="retro-btn" type="button" aria-label="Previous photo">←</button><button id="nextPhoto" class="retro-btn" type="button" aria-label="Next photo">→</button></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="page music-page" data-panel="music" hidden>
+            <div class="page-heading"><div><p class="small-label">THE BIRTHDAY PLAYLIST</p><h2>Something to play.</h2></div><span class="music-icon" aria-hidden="true">♫</span></div>
+            <div class="music-layout">
+              <div class="turntable">
+                <div class="record" id="record" aria-hidden="true"><div class="record-label"><span>J ♡ J</span><i></i></div></div>
+                <div class="record-arm" aria-hidden="true"></div>
+              </div>
+              <div class="player-panel">
+                <h3 id="trackTitle">Our little soundtrack</h3>
+                <p id="trackStatus">Choose an audio file from your device to play it here.</p>
+                <audio id="audioPlayer" controls preload="none"></audio>
+                <label class="retro-btn file-picker" for="songFile">Choose song <span aria-hidden="true">＋</span></label>
+                <input id="songFile" type="file" accept="audio/*" class="visually-hidden">
+                <p class="fine-print">The player uses a song you provide. No track is uploaded or included by default.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="page letter-page" data-panel="letter" hidden>
+            <div class="page-heading"><div><p class="small-label">A LITTLE LETTER FROM <span data-sender>JOHNREX</span></p><h2>For you, always.</h2></div><button id="skipTyping" class="retro-btn small" type="button">Show all text</button></div>
+            <article class="letter-sheet">
+              <div class="letter-main">
+                <p class="letter-salutation">My dearest <span data-recipient>Jian</span>,</p>
+                <div class="letter-text" id="letterText"></div>
+                <p class="letter-signature" id="letterSignature" hidden>Forever yours,<br><strong data-sender>Johnrex</strong> ♡</p>
+              </div>
+              <div class="bouquet" aria-hidden="true">
+                <div class="flower flower-a"><i></i></div><div class="flower flower-b"><i></i></div><div class="flower flower-c"><i></i></div><div class="flower flower-d"><i></i></div><div class="flower flower-e"><i></i></div>
+                <span class="stem one"></span><span class="stem two"></span><span class="stem three"></span>
+                <span class="leaf one"></span><span class="leaf two"></span>
+                <div class="bouquet-wrap"></div><span class="ribbon"></span>
+                <span class="bouquet-sparkle">✧</span>
+              </div>
+            </article>
+          </section>
+
+          <section class="page reply-page" data-panel="reply" hidden>
+            <div class="page-heading"><div><p class="small-label">YOUR TURN, LOVE</p><h2>Leave me a message.</h2></div><span class="music-icon" aria-hidden="true">✉</span></div>
+            <p class="reply-intro">Tell me your wish, what made you smile, or anything you want me to know.</p>
+            <form id="replyForm">
+              <label for="replyText">Dear <span data-sender>Johnrex</span>,</label>
+              <textarea id="replyText" rows="6" maxlength="2000" required placeholder="Write your message here…"></textarea>
+              <p class="char-count" id="replyCount">0 / 2000</p>
+              <div class="reply-actions">
+                <button type="submit" class="retro-btn primary">Copy my message</button>
+                <button id="shareReply" type="button" class="retro-btn">Share</button>
+                <button id="saveReply" type="button" class="text-btn">Save note</button>
+              </div>
+              <p class="fine-print">Your note is not sent automatically. Copy it or choose Share to send it to <span data-sender>Johnrex</span> yourself.</p>
+              <p class="status" id="replyStatus" role="status"></p>
+            </form>
+          </section>
+        </div>
+        <div class="window-footer">
+          <button id="previousFolder" class="retro-btn small" type="button">← Previous</button>
+          <div class="folder-progress" id="folderProgress" aria-label="Current section"></div>
+          <button id="nextFolder" class="retro-btn small primary" type="button">Next →</button>
+        </div>
+      </section>
+
+      <div class="closed-window" id="closedWindow" hidden>
+        <div class="closed-icon" aria-hidden="true">♡</div>
+        <h2>The desktop is yours.</h2>
+        <p>Choose a folder to reopen your surprise.</p>
+      </div>
+    </div>
+
+    <footer class="desktop-footer"><span><span data-recipient></span>.</span><span>Love, <span data-sender></span> ♡</span></footer>
+  </main>
+
+  <div class="launch-overlay" id="launchOverlay" role="dialog" aria-modal="true" aria-labelledby="launchTitle">
+    <section class="launch-window">
+      <div class="window-bar"><div class="window-title"><span class="file-icon">✳</span> Birthday message</div><span class="launch-heart">♥</span></div>
+      <div class="launch-body">
+        <div class="mini-cake" aria-hidden="true">🎂</div>
+        <div><p class="small-label">You've got a surprise!</p><h2 id="launchTitle">Hey, <span data-recipient>Jian</span> ♡</h2><p>A little birthday gift from <span data-sender>Johnrex</span> is ready to open.</p></div>
+      </div>
+      <div class="launch-actions">
+        <button id="openSurprise" class="retro-btn primary" type="button">Open my surprise <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </div>
+  <div id="confetti" aria-hidden="true"></div>
+  <noscript><p class="noscript">Enable JavaScript to open the birthday desktop.</p></noscript>
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
